@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- form: để tạo biểu mẫu thao tác  -->
+     <!--  -->
+    <form action="" method="post">
+        <!-- Thẻ input: tạo những ô người dùng nhập dữ liệu -->
+         <!-- type: xác định kiểu dự liệu người dùng nhập -->
+          <!-- placeholder Miêu tả hoặc ví dụ người dùng cần biết phải nhập gì -->
+           <!-- maxlength độ dài tối đa -->
+            <!-- minlenghth: độ dài tối thiểu -->
+             <!-- readonly: chỉ đọc -->
+              <!-- value: dữ liệu mặc định input -->
+        <div>
+            <!-- label: thẻ nhãn dán -->
+            <label for="userName123">Tên người dùng</label>
+            <input 
+            type="text" 
+            placeholder="nhap ten" 
+            maxlength="15" 
+            minlength="2"
+            name="userName"
+            id="userName"
+            value="Hoàng Minh Tuấn"
+            readonly
+            />
+        </div>
+        <br>
+        <div>Tuổi: <input type="number" name="age" id="age" required></div>
+        <br>
+        <div>Email: <input type="email" name="emai" id="email" required></div>
+        <br>
+        <div>Chọn màu yêu thích: <input type="color" name="color" id="color" required></div>
+        <br>
+        <div>Ngày tháng năm sinh: <input type="date" name="date" id="date" required></div>
+        <br>
+        <div>Mật khẩu: <input type="password"></div>
+        <br>
+        <!-- range: nhập rank -->
+        <div>Mật khẩu: <input type="range" name="" id=""></div>
+        <button type="submit">Submit</button>
+        <!-- textarea: Hiện input nhueng nó có thêm nhiều dòng: dùng để nhập bài đoạn -->
+        <div><textarea name="age" rows="5" id="12"></textarea></div>
+        <!-- 
+        radio: chọn lựa chọn - chỉ được chọn 1 lựa chọn
+        select: lựa chọn
+        se
+         -->
+        <div>
+        <label for="nam">Nam</label>
+        <input type="radio" name="GioiTinh" id="nam" value="nam">
+        <label for="nu">Nu</label> 
+        <input type="radio" name="GioiTinh" id="nu" value="nu">
+    </div>
+    <div>
+        <label for="thanhpho">Thành Phố sinh sống</label>
+        <select name="thanhpho" id="thanhpho" multiple>
+            <option value="haNam">Ha Nam</option>
+            <option value="haNoi" disabled>Ha Noi</option>
+            <option value="yenBai" selected>Yen Bai</option>
+        </select>
+    </div>
+    </form>
+
+</body>
+</html>
